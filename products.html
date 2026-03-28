@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Fashion | Product Showcase</title>
+    <meta name="description" content="View our luxurious collection of high fashion products, exclusively designed by Lumina Fashion House.">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="marquee-container">
+        <marquee direction="left" scrollamount="6">
+            ✨ LATEST DROPS: Our new spring collection is now live! ✨ EXCLUSIVE OFFER: Get a free accessory with your first purchase! ✨
+        </marquee>
+    </div>
+
+    <header class="header">
+        <div class="navbar container">
+            <div class="logo">
+                <a href="index.html"><h1>LUMINA</h1></a>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="products.html" class="active">Products</a>
+                <a href="trustees.html">Board of Trustees</a>
+                <a href="contact.html">Inquiries</a>
+                <a href="events.html">Events</a>
+            </nav>
+            <div class="header-actions">
+                <button id="theme-toggle" class="btn btn-outline">Toggle Theme</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="page-content container">
+        <div class="page-header">
+            <h2 class="page-title">Product Showcase</h2>
+            <p class="page-subtitle">Exquisite designs tailored to absolute perfection. Browse our meticulously crafted pieces.</p>
+        </div>
+
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-image-wrapper">
+                    <img src="assets/lumina_product_1_1774706603075.png" alt="Elegant Evening Gown" class="product-image" loading="lazy">
+                    <div class="product-overlay">
+                        <button class="btn btn-primary btn-sm view-product-btn">Quick View</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Veridian Velvet Gown</h3>
+                    <p class="product-category">Evening Wear</p>
+                    <p class="product-price">₦2,400</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image-wrapper">
+                    <img src="assets/lumina_product_2_1774706619165.png" alt="Stylish Urban Streetwear" class="product-image" loading="lazy">
+                    <div class="product-overlay">
+                        <button class="btn btn-primary btn-sm view-product-btn">Quick View</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Midnight Moto Jacket</h3>
+                    <p class="product-category">Urban Streetwear</p>
+                    <p class="product-price">₦1,850</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image-wrapper">
+                    <img src="assets/lumina_product_3_1774706680458.png" alt="Luxury Designer Handbag" class="product-image" loading="lazy">
+                    <div class="product-overlay">
+                        <button class="btn btn-primary btn-sm view-product-btn">Quick View</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Elara Classique Handbag</h3>
+                    <p class="product-category">Accessories</p>
+                    <p class="product-price">₦3,200</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <h2>Lumina</h2>
+            </div>
+            <div class="footer-copy">
+                &copy; <span id="current-year"></span> Lumina Fashion House. All Rights Reserved.
+            </div>
+            <div class="footer-actions">
+                <button id="show-dom-btn" class="btn btn-outline btn-sm">Show DOM Structure</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for DOM Structure -->
+    <div class="modal-overlay" id="dom-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Document Object Model (DOM) Structure</h2>
+                <button class="close-btn" id="close-dom-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <pre id="dom-tree"></pre>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Quick View Modal -->
+    <div class="modal-overlay" id="product-modal">
+        <div class="modal-content product-modal-content">
+            <button class="close-btn" id="close-product-modal">&times;</button>
+            <div class="product-modal-body">
+                <h2 id="modal-product-name">Product Name</h2>
+                <p>An exquisite piece from the Lumina collection, perfect for elevating any wardrobe with its unique design and flawless craftsmanship.</p>
+                <button class="btn btn-primary">Add to Bag</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

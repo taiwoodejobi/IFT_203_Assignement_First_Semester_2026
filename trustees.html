@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Fashion | Board of Trustees</title>
+    <meta name="description" content="Meet the visionary group members behind Lumina Fashion House's creation.">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="marquee-container">
+        <marquee direction="left" scrollamount="6">
+            ✨ MEET THE VISIONARIES: Join us next Tuesday for a Q&A with our Board of Trustees. ✨
+        </marquee>
+    </div>
+
+    <header class="header">
+        <div class="navbar container">
+            <div class="logo">
+                <a href="index.html">
+                    <h1>LUMINA</h1>
+                </a>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="trustees.html" class="active">Board of Trustees</a>
+                <a href="contact.html">Inquiries</a>
+                <a href="events.html">Events</a>
+            </nav>
+            <div class="header-actions">
+                <button id="theme-toggle" class="btn btn-outline">Toggle Theme</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="page-content container">
+        <div class="page-header">
+            <h2 class="page-title">Board of Trustees</h2>
+            <p class="page-subtitle">The visionary minds shaping the future of fashion. Meet our esteemed group members
+                who are driving innovation at Lumina.</p>
+        </div>
+
+        <div class="trustees-grid">
+            <div class="trustee-card">
+                <div class="trustee-image-container">
+                    <img src="assets/taiwo_paul_odejobi.jpeg" alt="Taiwo Paul Odejobi" class="trustee-image">
+                </div>
+                <div class="trustee-info">
+                    <h3 class="trustee-name">Taiwo Paul Odejobi</h3>
+                    <p class="trustee-title">Matriculation Number: 2024/C/IT/0508</p>
+                    <p class="trustee-bio">Student ID Number: 301789632</p>
+                    <a href="mailto:taiwo.odejobi@miva.edu.ng">taiwo.odejobi@miva.edu.ng</a>
+                </div>
+            </div>
+
+            <div class="trustee-card">
+                <div class="trustee-image-container">
+                    <img src="assets/ifeanyi_udoye.png" alt="Ifeanyi Udoye"
+                        class="trustee-image">
+                </div>
+                <div class="trustee-info">
+                    <h3 class="trustee-name">Ifeanyi Udoye</h3>
+                    <p class="trustee-title">Matriculation Number: 2025/B/IT/0240</p>
+                    <p class="trustee-bio">Student ID Number: 301861882</p>
+                    <a href="mailto:i.udoye1882@miva.edu.ng">i.udoye1882@miva.edu.ng</a>
+                </div>
+            </div>
+
+            <div class="trustee-card">
+                <div class="trustee-image-container">
+                    <img src="assets/mohammed_damilola_abolade.png" alt="Mohammed Damilola Abolade"
+                        class="trustee-image">
+                </div>
+                <div class="trustee-info">
+                    <h3 class="trustee-name">Mohammed Damilola Abolade</h3>
+                    <p class="trustee-title">Matriculation Number: 2025/B/IT/0167</p>
+                    <p class="trustee-bio">Student ID Number: 301838423</p>
+                    <a href="mailto:m.abolade8423@miva.edu.ng">m.abolade8423@miva.edu.ng</a>
+                </div>
+            </div>
+
+            <div class="trustee-card">
+                <div class="trustee-image-container">
+                    <img src="assets/danasabe_samuel.png" alt="Danasabe Samuel"
+                        class="trustee-image">
+                </div>
+                <div class="trustee-info">
+                    <h3 class="trustee-name">Danasabe Samuel</h3>
+                    <p class="trustee-title">Matriculation Number: 2025/B/IT/0218</p>
+                    <p class="trustee-bio">Student ID Number: 301864843</p>
+                    <a href="mailto:D.Samuel4843@miva.edu.ng">D.Samuel4843@miva.edu.ng</a>
+                </div>
+            </div>
+        </div>
+
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <h2>Lumina</h2>
+            </div>
+            <div class="footer-copy">
+                &copy; <span id="current-year"></span> Lumina Fashion House. All Rights Reserved.
+            </div>
+            <div class="footer-actions">
+                <button id="show-dom-btn" class="btn btn-outline btn-sm">Show DOM Structure</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for DOM Structure -->
+    <div class="modal-overlay" id="dom-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Document Object Model (DOM) Structure</h2>
+                <button class="close-btn" id="close-dom-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <pre id="dom-tree"></pre>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

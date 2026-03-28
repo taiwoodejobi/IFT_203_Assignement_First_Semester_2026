@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Fashion | Home</title>
+    <meta name="description" content="Welcome to Lumina Fashion, your destination for high-end couture, luxurious style, and chic fashion accessories.">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="marquee-container">
+        <marquee direction="left" scrollamount="6">
+            ✨ UPCOMING EVENT: Spring Fashion Week kicks off on April 10th! Catch our newest runway looks. ✨ DON'T MISS OUT: Free styling consultations available this month! ✨
+        </marquee>
+    </div>
+
+    <header class="header">
+        <div class="navbar container">
+            <div class="logo">
+                <a href="index.html"><h1>LUMINA</h1></a>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="products.html">Products</a>
+                <a href="trustees.html">Board of Trustees</a>
+                <a href="contact.html">Inquiries</a>
+                <a href="events.html">Events</a>
+            </nav>
+            <div class="header-actions">
+                <button id="theme-toggle" class="btn btn-outline">Toggle Theme</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-content">
+                <h2 class="hero-title">Elegance Redefined.</h2>
+                <p class="hero-subtitle">Discover the latest in high fashion and luxury wear, tailored exclusively for you.</p>
+                <div class="hero-buttons">
+                    <a href="products.html" class="btn btn-primary">Shop Collection</a>
+                    <a href="contact.html" class="btn btn-secondary">Book Appointment</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section container">
+            <div class="grid-2">
+                <div class="info-card">
+                    <h3>About Us</h3>
+                    <p>Lumina Fashion House is a newly established collective dedicated to innovating modern fashion while preserving classic, timeless elegance. Designed by our board of visionary creatives, every piece tells a story.</p>
+                </div>
+                <div class="info-card">
+                    <h3>Our Vision</h3>
+                    <p>We envision a world where luxury fashion is an expression of individuality and art. Through sustainable practices and cutting-edge design, Lumina introduces a fresh perspective into haute couture.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <h2>Lumina</h2>
+            </div>
+            <div class="footer-copy">
+                &copy; <span id="current-year"></span> Lumina Fashion House. All Rights Reserved.
+            </div>
+            <div class="footer-actions">
+                <button id="show-dom-btn" class="btn btn-outline btn-sm">Show DOM Structure</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for DOM Structure -->
+    <div class="modal-overlay" id="dom-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Document Object Model (DOM) Structure</h2>
+                <button class="close-btn" id="close-dom-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <pre id="dom-tree"></pre>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
